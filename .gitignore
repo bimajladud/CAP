@@ -1,0 +1,19 @@
+# Build outputs
+bin/
+obj/
+
+# IDE
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# Gurobi native binaries (too large, installed separately)
+bin/Debug/net8.0/runtimes/
+
+# IIS diagnostic file
+iis_report.ilp
