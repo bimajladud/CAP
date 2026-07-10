@@ -14,7 +14,7 @@ namespace TSN_code.Core
         private readonly int _timeHorizon;
         private int _nextLocUuid;
         private int _nextVertUuid;
-        private int _nextArcUuid;
+        private int _nextArcUuid;//
 
         public DiscreteBuilder(cTerminal terminal, int timeHorizon)
         {
