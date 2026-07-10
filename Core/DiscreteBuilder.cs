@@ -4,7 +4,7 @@ using TSN_code.Models;
 
 namespace TSN_code.Core
 {
-    //&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+    //******************************************************************
     /// <summary>
     /// 离散化构建器：cTerminal → DiscreteInstance (cLocation + 每船cNetwork)
     /// 含 getDiscreteVertex() 和 getDiscreteArcs() 方法
